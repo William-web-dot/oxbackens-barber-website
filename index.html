@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111111">
+  <meta name="description" content="Oxbackens Barber i Västerås. Boka klippning, skäggtrimning och rakning online.">
+  <title>Oxbackens Barber | Västerås</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Oxbackens Barber startsida">
+      <span class="brand-icon" aria-hidden="true">✂</span>
+      <span class="brand-name">OXBACKENS <b>BARBER</b></span>
+    </a>
+    <nav class="desktop-nav" aria-label="Huvudmeny">
+      <a href="#services">Behandlingar</a>
+      <a href="#about">Om oss</a>
+      <a href="#visit">Hitta hit</a>
+      <a class="nav-book" href="#booking">Boka tid <span>↗</span></a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="Öppna meny" aria-expanded="false">☰</button>
+  </header>
+  <nav class="mobile-nav" id="mobileNav" aria-label="Mobilmeny">
+    <a href="#services">Behandlingar</a><a href="#about">Om oss</a><a href="#visit">Hitta hit</a><a href="#booking">Boka tid</a>
+  </nav>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span></span> BARBERARE I VÄSTERÅS <span></span></p>
+        <h1>SKARP STIL.<br><em>RÄTT KÄNSLA.</em></h1>
+        <p class="hero-copy">Från klassisk klippning till skin fade och skäggtrimning. Välkommen in till Oxbackens Barber.</p>
+        <div class="hero-actions">
+          <a class="button button-gold" href="#booking">BOKA DIN TID <span>↗</span></a>
+          <a class="button button-ghost" href="tel:0764224677">RING 076-422 46 77</a>
+        </div>
+        <div class="hero-bottom"><span>STORA GATAN 86 · VÄSTERÅS</span><span>PERSONLIG SERVICE. SKARPA RESULTAT.</span></div>
+      </div>
+      <div class="hero-stamp" aria-hidden="true"><span>O</span><small>EST.<br>VÄSTERÅS</small></div>
+    </section>
+
+    <section class="ticker" aria-label="Salongens erbjudande">
+      <div>KLIPPNING <i>✦</i> SKÄGGTRIMNING <i>✦</i> SKIN FADE <i>✦</i> RAKNING <i>✦</i> STYLING <i>✦</i> KLIPPNING <i>✦</i> SKÄGGTRIMNING <i>✦</i></div>
+    </section>
+
+    <section class="services section" id="services">
+      <div class="section-top">
+        <div><p class="eyebrow dark">VÅRA BEHANDLINGAR</p><h2>DIN STIL.<br><em>VÅRT HANTVERK.</em></h2></div>
+        <p class="section-intro">Välj din behandling och boka en tid som passar. Alla bokningsbara tider visas i 30-minutersintervall.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card"><span class="service-number">01</span><div><h3>Klippning &amp; Skäggtrimning</h3><p>En fräsch klippning med vältrimmat skägg.</p></div><strong>250 <small>kr</small></strong></article>
+        <article class="service-card"><span class="service-number">02</span><div><h3>Skäggtrimning &amp; Rakning</h3><p>Form, finish och en ren rakning.</p></div><strong>250 <small>kr</small></strong></article>
+        <article class="service-card"><span class="service-number">03</span><div><h3>Fade Klippning &amp; Skin Fade</h3><p>En skarp fade med rena övergångar.</p></div><strong>250 <small>kr</small></strong></article>
+        <article class="service-card"><span class="service-number">04</span><div><h3>Enkel Klippning</h3><p>Klassisk klippning, anpassad efter dig.</p></div><strong>250 <small>kr</small></strong></article>
+        <article class="service-card"><span class="service-number">05</span><div><h3>Klippning &amp; Trådning</h3><p>Klippning kombinerad med trådning.</p></div><strong>250 <small>kr</small></strong></article>
+        <article class="service-card"><span class="service-number">06</span><div><h3>Student-Ungdom Klippning</h3><p>Klippning till student- och ungdomspris.</p></div><strong>200 <small>kr</small></strong></article>
+        <article class="service-card service-card-featured"><span class="service-number">07</span><div><h3>Dam Klippning</h3><p>Klippning med fokus på form och känsla.</p></div><strong>350 <small>kr</small></strong></article>
+      </div>
+      <p class="price-note">Priser enligt salongens prislista.</p>
+    </section>
+
+    <section class="booking-section" id="booking">
+      <div class="booking-wrap">
+        <div class="booking-copy">
+          <p class="eyebrow">BOKA ONLINE</p>
+          <h2>DIN NÄSTA<br><em>KLIPPNING</em><br>BÖRJAR HÄR.</h2>
+          <p>Välj behandling, datum och en ledig tid. Det tar bara en liten stund att boka.</p>
+          <div class="booking-points"><span>01 <b>Välj behandling</b></span><span>02 <b>Välj datum &amp; tid</b></span><span>03 <b>Lämna dina uppgifter</b></span></div>
+          <p class="booking-small">Betalning sker på salongen. Swish-betalning online kan läggas till senare.</p>
+        </div>
+        <form class="booking-card" id="bookingForm">
+          <div class="booking-card-head"><div><p class="eyebrow dark">ONLINEBOKNING</p><h3>Boka din tid</h3></div><span class="duration">30 MIN / TID</span></div>
+          <label for="service">1. Välj behandling</label>
+          <select id="service" name="service" required>
+            <option value="Klippning & Skäggtrimning" data-price="250">Klippning &amp; Skäggtrimning — 250 kr</option>
+            <option value="Skäggtrimning & Rakning" data-price="250">Skäggtrimning &amp; Rakning — 250 kr</option>
+            <option value="Fade Klippning & Skin Fade" data-price="250">Fade Klippning &amp; Skin Fade — 250 kr</option>
+            <option value="Enkel Klippning" data-price="250">Enkel Klippning — 250 kr</option>
+            <option value="Klippning & Trådning" data-price="250">Klippning &amp; Trådning — 250 kr</option>
+            <option value="Student-Ungdom Klippning" data-price="200">Student-Ungdom Klippning — 200 kr</option>
+            <option value="Dam Klippning" data-price="350">Dam Klippning — 350 kr</option>
+          </select>
+          <label>2. Välj datum</label>
+          <div class="date-picker" id="datePicker" aria-label="Välj datum"></div>
+          <label>3. Välj tid</label>
+          <div class="time-grid" id="timeGrid"><p class="muted">Välj ett datum för att se tider.</p></div>
+          <div class="form-divider"></div>
+          <label for="customerName">4. Dina uppgifter</label>
+          <div class="input-grid">
+            <input id="customerName" name="name" autocomplete="name" placeholder="För- och efternamn" required>
+            <input id="customerPhone" name="phone" type="tel" autocomplete="tel" placeholder="Telefonnummer" required>
+          </div>
+          <input id="customerEmail" name="email" type="email" autocomplete="email" placeholder="E-post (valfritt)">
+          <button class="button button-gold submit-button" type="submit">FÖRHANDSVISA BOKNING <span>↗</span></button>
+          <p class="form-note">Detta är en visningsdemo. Ingen riktig bokning skickas eller sparas ännu.</p>
+          <div class="booking-result" id="bookingResult" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="about-panel"><div class="barber-pole"><span></span></div><p class="eyebrow">OXBACKENS BARBER</p><h2>MER ÄN BARA<br><em>EN KLIPPNING.</em></h2><p>Vi vill att du ska känna dig välkommen och lämna salongen med en stil du trivs i. Hos oss hittar du behandlingar för både hår och skägg, med personligt bemötande i fokus.</p><a class="text-link" href="#booking">HITTA DIN TID <span>↗</span></a></div>
+      <div class="about-detail"><span class="big-quote">“</span><h3>Välkommen in.<br>Vi tar hand om resten.</h3><p>Oxbackens Barber<br>Stora Gatan 86, Västerås</p><a href="tel:0764224677">076-422 46 77</a></div>
+    </section>
+
+    <section class="visit-section" id="visit">
+      <div class="visit-inner">
+        <div><p class="eyebrow">HITTA HIT</p><h2>VI SES PÅ<br><em>STORA GATAN.</em></h2><p class="address">Stora Gatan 86<br>724 60 Västerås</p><a class="button button-gold" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Stora+Gatan+86%2C+724+60+V%C3%A4ster%C3%A5s">VÄGBESKRIVNING ↗</a></div>
+        <div class="hours-card"><h3>ÖPPETTIDER</h3><div><span>Måndag – Fredag</span><b>10:00 – 20:00</b></div><div><span>Lördag </span><b>11:00 – 19:00</b></div><p>Ring oss om du har frågor om en behandling eller bokning.</p><a href="tel:0764224677">076-422 46 77</a></div>
+      </div>
+    </section>
+  </main>
+  <footer><a class="brand" href="#home"><span class="brand-icon">✂</span><span class="brand-name">OXBACKENS <b>BARBER</b></span></a><span>© <span id="year"></span> Oxbackens Barber · Västerås</span><a href="tel:0764224677">076-422 46 77</a></footer>
+</body>
+</html>
